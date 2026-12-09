@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+.cache/
+data/
+datasets/
+models/
+*.safetensors
+figure_[1-4]_*.png

@@ -1,0 +1,6 @@
+Category,Resumes Evaluated,Precision,Recall,F1-score
+skill,5,0.320,0.297,0.308
+degree,5,0.800,0.500,0.615
+university,5,0.545,0.667,0.600
+job title,5,0.104,0.421,0.167
+company,5,0.394,0.371,0.382
